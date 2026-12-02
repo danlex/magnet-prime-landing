@@ -65,6 +65,28 @@ h3 { font-size: clamp(1.25rem, 2.2vw, 1.7rem); letter-spacing: -.027em; }
 .facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem 1.5rem; margin: 1.25rem 0 0; }
 dt { font-weight: 700; }
 dd { margin: .28rem 0 0; color: var(--muted); }
+.campaign-table { border-collapse: collapse; width: min(100%, 42rem); margin-top: 1.6rem; font-variant-numeric: tabular-nums; }
+.campaign-table caption { text-align: left; font-weight: 700; margin-bottom: .45rem; }
+.campaign-table th, .campaign-table td { border-bottom: 1px solid var(--border); padding: .5rem .3rem; text-align: right; }
+.campaign-table th:first-child { text-align: left; }
+.campaign-table thead, .campaign-table tfoot { background: #e8ebdb; }
+.campaign-table tbody th { font-weight: 500; }
+.campaign-table tfoot { font-weight: 700; }
+.plan-data { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 2rem; margin-top: 1.7rem; }
+.plan-data > div { border-top: 1px solid var(--border); padding-top: .75rem; }
+.plan-data h4 { margin: 0 0 .45rem; font-size: 1.05rem; }
+.plan-data p { color: var(--muted); margin: .6rem 0 0; }
+.budget { margin: 0; }
+.budget > div { display: flex; justify-content: space-between; gap: .75rem; border-bottom: 1px solid var(--border); padding: .24rem 0; }
+.budget dt { font-weight: 500; }
+.budget dd { margin: 0; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.funnel { list-style: none; padding: 0; margin: 0; }
+.funnel strong { color: var(--green); font-variant-numeric: tabular-nums; }
+.funnel span { color: var(--muted); }
+.adjustment { padding: .72rem .9rem; margin-top: 1.35rem; background: #e8ebdb; border-radius: .4rem; }
+.adjustment summary { cursor: pointer; font-weight: 700; }
+.adjustment summary:focus-visible { outline: 3px solid #37714f; outline-offset: 3px; }
+.adjustment p { margin: .55rem 0 0; color: var(--muted); }
 .website-copy { margin: 1.1rem 0 0; max-width: 34rem; }
 .website-copy blockquote { margin: 0 0 .75rem; border-left: .35rem solid var(--green); padding: .55rem 1.1rem; }
 .website-copy strong { font: 700 clamp(1.8rem, 4vw, 2.85rem) "Space Grotesk", system-ui, sans-serif; }
@@ -79,6 +101,7 @@ dd { margin: .28rem 0 0; color: var(--muted); }
 .banner span { font-weight: 700; font-size: .9rem; }
 .instagram { background: var(--lime); color: var(--ink); aspect-ratio: 4 / 5; }
 .x { background: #202c53; color: #fff; aspect-ratio: 16 / 9; }
+.x strong { max-width: 17ch; font-size: clamp(1.35rem, 3.2vw, 2.8rem); }
 .tiktok { background: #ffb894; color: var(--ink); aspect-ratio: 9 / 16; }
 .architecture { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.3rem 2rem; margin-bottom: 0; }
 .architecture div { border-top: 1px solid var(--border); padding-top: .75rem; }
@@ -92,7 +115,8 @@ dd { margin: .28rem 0 0; color: var(--muted); }
   .wrap { width: calc(100% - 2rem); }
   .top { align-items: flex-start; flex-direction: column; gap: .6rem; }
   nav { gap: .25rem .9rem; }
-  .architecture { grid-template-columns: 1fr; }
+  .architecture, .plan-data { grid-template-columns: 1fr; }
+  .campaign-table { font-size: .9rem; }
   .banners { grid-template-columns: minmax(0, 1fr) minmax(0, .8fr); }
   .banners figure:nth-child(2) { grid-column: 1 / -1; grid-row: 2; }
 }
