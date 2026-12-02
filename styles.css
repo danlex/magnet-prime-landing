@@ -72,6 +72,11 @@ dd { margin: .28rem 0 0; color: var(--muted); }
 .campaign-table thead, .campaign-table tfoot { background: #e8ebdb; }
 .campaign-table tbody th { font-weight: 500; }
 .campaign-table tfoot { font-weight: 700; }
+.screening { margin-top: 1.7rem; max-width: 70ch; }
+.screening h4 { margin: 0; font-size: 1.05rem; }
+.screening ol, .study-steps ol { padding-left: 1.35rem; }
+.screening li + li, .study-steps li + li { margin-top: .55rem; }
+.screening p { color: var(--muted); margin-bottom: 0; }
 .plan-data { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 2rem; margin-top: 1.7rem; }
 .plan-data > div { border-top: 1px solid var(--border); padding-top: .75rem; }
 .plan-data h4 { margin: 0 0 .45rem; font-size: 1.05rem; }
@@ -92,6 +97,7 @@ dd { margin: .28rem 0 0; color: var(--muted); }
 .website-copy strong { font: 700 clamp(1.8rem, 4vw, 2.85rem) "Space Grotesk", system-ui, sans-serif; }
 .website-copy p { margin: .4rem 0; }
 .website-copy figcaption, .banners figcaption { color: var(--muted); }
+.sample-link a { color: var(--green); font-weight: 700; text-underline-offset: .2em; }
 .banners { display: grid; grid-template-columns: 1fr 1.3fr .8fr; align-items: start; gap: clamp(.8rem, 3vw, 1.5rem); margin-top: 1rem; }
 .banners figure { margin: 0; }
 .banners figcaption { margin-top: .3rem; }
@@ -103,11 +109,24 @@ dd { margin: .28rem 0 0; color: var(--muted); }
 .x { background: #202c53; color: #fff; aspect-ratio: 16 / 9; }
 .x strong { max-width: 17ch; font-size: clamp(1.35rem, 3.2vw, 2.8rem); }
 .tiktok { background: #ffb894; color: var(--ink); aspect-ratio: 9 / 16; }
+.channel-copy > div { border-top: 1px solid var(--border); padding-top: .7rem; }
+.study-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.3rem 2rem; align-items: start; }
+.invitation { background: var(--dark); color: var(--white); border-radius: .8rem; padding: clamp(1.15rem, 3vw, 1.7rem); }
+.invitation .label { color: var(--lime); margin: 0 0 .65rem; }
+.invitation dl { margin: 1rem 0; }
+.invitation dl > div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem .75rem; border-top: 1px solid #77937a; padding: .38rem 0; }
+.invitation dd { margin: 0; color: var(--white); }
+.invitation > p:last-child { color: #dce5d2; margin-bottom: 0; }
+.study-steps { padding-top: .65rem; }
+.study-steps li { color: var(--muted); }
+.study-steps strong { color: var(--ink); }
+.comparison { margin-top: 0; }
+.measurement-note { max-width: 72ch; color: var(--muted); }
 .architecture { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.3rem 2rem; margin-bottom: 0; }
 .architecture div { border-top: 1px solid var(--border); padding-top: .75rem; }
 .foot { border-top: 1px solid var(--border); font-weight: 600; }
 @media (max-width: 740px) {
-  .hero, .section-head { grid-template-columns: 1fr; }
+  .hero, .section-head, .study-grid { grid-template-columns: 1fr; }
   .hero { gap: 1.8rem; }
   .facts { grid-template-columns: 1fr; }
 }
