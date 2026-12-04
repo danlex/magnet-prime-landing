@@ -49,3 +49,17 @@
 @media (max-width: 740px) {
   .editorial-grid, .directory-grid, .review-grid { grid-template-columns: 1fr; }
 }
+
+.social-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.social-card { padding: clamp(1rem, 3vw, 1.5rem); background: var(--paper); border: 1px solid var(--border); border-radius: .75rem; overflow-wrap: anywhere; }
+.social-card p, .social-card li { color: var(--muted); }
+.social-card a { color: var(--green); font-weight: 700; text-underline-offset: .2em; }
+.social-card ol { padding-left: 1.35rem; }
+.social-card.youtube-card { background: var(--dark); border-color: var(--dark); color: var(--white); }
+.youtube-card p, .youtube-card li { color: #dce5d2; }
+.youtube-card a { color: var(--lime); }
+.youtube-preview { display: block; width: 100%; height: auto; margin-block: .8rem 1rem; border-radius: .4rem; }
+#publicare code { overflow-wrap: anywhere; }
+@media (max-width: 740px) {
+  .social-grid { grid-template-columns: 1fr; }
+}
