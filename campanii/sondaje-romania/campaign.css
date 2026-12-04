@@ -1,0 +1,27 @@
+.participant-hero { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.participant-photo { width: 100%; height: auto; display: block; border-radius: .9rem; box-shadow: .45rem .5rem 0 #e1e6d3; }
+.campaign-notice { border-left: 3px solid var(--green); padding: .35rem .7rem; color: var(--muted); font-size: .9375rem; }
+.plan-intro { padding-block: clamp(2.4rem, 6vw, 4.5rem); }
+.plan-intro h1 { font-size: clamp(2.4rem, 5.2vw, 4.3rem); max-width: 20ch; }
+.plan-intro .intro { max-width: 68ch; }
+.plan-summary { max-width: 50rem; margin-bottom: 0; }
+.plan-summary > div { border-top: 1px solid var(--border); padding-top: .6rem; }
+.plan-summary dd { margin-top: .1rem; }
+.plan-table { width: 100%; margin-top: 1rem; }
+.plan-table th, .plan-table td { text-align: left; vertical-align: top; padding: .55rem .65rem; }
+.plan-table thead th { background: #e8ebdb; }
+.plan-table tbody td { color: var(--muted); }
+.campaign-copy { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.campaign-copy article { border: 1px solid var(--border); border-radius: .75rem; background: var(--paper); overflow: hidden; }
+.campaign-copy img { width: 100%; height: auto; display: block; aspect-ratio: 4 / 3; object-fit: contain; background: var(--dark); border-bottom: 1px solid var(--border); }
+.campaign-copy article > div { padding: 1rem; }
+.campaign-copy p { color: var(--muted); }
+.campaign-copy a, .plan-source a { color: var(--green); font-weight: 700; text-underline-offset: .2em; }
+.plan-source { max-width: 80ch; color: var(--muted); }
+.plan-source li + li { margin-top: .65rem; }
+@media (max-width: 820px) {
+  .participant-hero, .campaign-copy { grid-template-columns: 1fr; }
+  .plan-table th, .plan-table td { padding-inline: .35rem; }
+}
+.plan-subheading { margin-top: 1.65rem; }
+.measurement-note code { overflow-wrap: anywhere; }
